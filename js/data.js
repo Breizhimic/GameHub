@@ -236,10 +236,10 @@ const GAMES_DATA = [
   },
   {
     id: "donkeykong",
-    title: "Donkey Kong",
+    title: "Barrel Tower",
     emoji: "🦍",
     description: "Grimpez les échafaudages, évitez les tonneaux, sauvez la princesse. L'arcade légendaire.",
-    longDescription: "Une recréation du classique Donkey Kong de 1981. Grimpez les plateformes et les échelles sous une pluie de tonneaux lancés par le gorille géant. Minutage précis, réflexes rapides et stratégie sont indispensables pour atteindre le sommet.",
+    longDescription: "Un jeu de plateforme inspiré des classiques d'arcade des années 1980. Grimpez les plateformes et les échelles sous une pluie de tonneaux lancés par le gorille géant. Minutage précis, réflexes rapides et stratégie sont indispensables pour atteindre le sommet.",
     category: "action",
     tags: ["#arcade", "#rétro", "#plateforme"],
     playUrl: "https://breizhimic.github.io/DonkeyKong/",

@@ -21,7 +21,7 @@ GameHub les rassemble sur une page, avec filtres, recherche et statistiques.
 | Centipède | action | [jouer](https://breizhimic.github.io/Centipede/) | [Centipede](https://github.com/Breizhimic/Centipede) |
 | Space Invaders | action | [jouer](https://breizhimic.github.io/SpaceInvaders/) | [SpaceInvaders](https://github.com/Breizhimic/SpaceInvaders) |
 | Tetris | logique | [jouer](https://breizhimic.github.io/Tetris/) | [Tetris](https://github.com/Breizhimic/Tetris) |
-| Donkey Kong | action | [jouer](https://breizhimic.github.io/DonkeyKong/) | [DonkeyKong](https://github.com/Breizhimic/DonkeyKong) |
+| Barrel Tower | action | [jouer](https://breizhimic.github.io/DonkeyKong/) | [DonkeyKong](https://github.com/Breizhimic/DonkeyKong) |
 
 ## Le site
 
