@@ -8,7 +8,7 @@ const GAMES_DATA = [
     id: "demineur",
     title: "Démineur",
     emoji: "💣",
-    description: "Le classique absolu. Déjoue les mines en utilisant la logique pure. Chaque case est un indice — chaque erreur est fatale.",
+    description: "Le classique absolu. Déjouez les mines par la seule logique. Chaque case est un indice — chaque erreur est fatale.",
     longDescription: "Adapté du célèbre Minesweeper, ce Démineur implémente les règles classiques avec des grilles de difficulté variable. Un algorithme de flood-fill révèle automatiquement les zones sûres, et le générateur garantit que la première case n'est jamais une mine.",
     category: "logic",
     tags: ["#puzzle", "#classique", "#logique"],
@@ -31,8 +31,8 @@ const GAMES_DATA = [
     id: "snake",
     title: "Snake",
     emoji: "🐍",
-    description: "Le reptile légendaire est de retour. Mange, grandis, survive. Plus tu es long, plus c'est délicat.",
-    longDescription: "Une réimplementation moderne du Snake classique avec rendu Canvas, collisions précises, et un système de score progressif. La vitesse augmente au fil des fruits collectés, testant vos réflexes à chaque palier.",
+    description: "Le reptile légendaire est de retour. Mangez, grandissez, survivez. Plus le serpent est long, plus c'est délicat.",
+    longDescription: "Une réimplémentation moderne du Snake classique avec rendu Canvas, collisions précises et un système de score progressif. La vitesse augmente au fil des fruits collectés, testant vos réflexes à chaque palier.",
     category: "action",
     tags: ["#arcade", "#rétro", "#action"],
     playUrl: "https://breizhimic.github.io/Snake/",
@@ -43,7 +43,7 @@ const GAMES_DATA = [
       "Rendu Canvas fluide",
       "Vitesse progressive",
       "Système de score avec records",
-      "Effets visuels neon"
+      "Effets visuels néon"
     ],
     controls: "Flèches ou ZQSD : Diriger le serpent — Espace : Pause",
     badges: ["popular"],
@@ -54,7 +54,7 @@ const GAMES_DATA = [
     id: "tictactoe",
     title: "Tic Tac Toe",
     emoji: "⭕",
-    description: "Affronte une IA Minimax imbattable — ou joue contre un ami. Stratégie ou reflexes ?",
+    description: "Affrontez une IA Minimax imbattable, ou jouez contre un ami. Stratégie ou réflexes ?",
     longDescription: "Ce Morpion intègre l'algorithme Minimax complet avec élagage alpha-bêta. L'IA joue de façon optimale — la seule issue possible contre elle est le match nul. Un mode deux joueurs permet aussi d'affronter un ami.",
     category: "logic",
     tags: ["#ia", "#algorithme", "#stratégie"],
@@ -77,8 +77,8 @@ const GAMES_DATA = [
     id: "blockbreaker",
     title: "Block Breaker",
     emoji: "🧱",
-    description: "Physics engine custom, rebonds précis, niveaux variés. Casse tout, satisfaction garantie.",
-    longDescription: "Un Breakout/Arkanoid moderne avec un moteur physique implémenté from scratch. La balle rebondit selon des angles calculés précisément, les briques ont des valeurs différentes, et les power-ups ajoutent de la variété à chaque niveau.",
+    description: "Moteur physique maison, rebonds précis, niveaux variés. Cassez tout, satisfaction garantie.",
+    longDescription: "Un Breakout/Arkanoid moderne avec un moteur physique écrit de zéro. La balle rebondit selon des angles calculés précisément, les briques ont des valeurs différentes, et les power-ups ajoutent de la variété à chaque niveau.",
     category: "action",
     tags: ["#physique", "#arcade", "#niveaux"],
     playUrl: "https://breizhimic.github.io/BlockBreaker/",
@@ -86,7 +86,7 @@ const GAMES_DATA = [
     difficulty: "Moyen",
     playtime: "5–20 min",
     features: [
-      "Moteur physique custom",
+      "Moteur physique maison",
       "Angles de rebond précis",
       "Plusieurs niveaux",
       "Power-ups variés"
@@ -100,8 +100,8 @@ const GAMES_DATA = [
     id: "pong",
     title: "Pong",
     emoji: "🏓",
-    description: "Le premier jeu vidéo revisité avec une esthétique neon. 1vs1 ou contre une IA redoutable.",
-    longDescription: "Le père de tous les jeux revient sous une identité visuelle neon futuriste. L'IA adverse adapte sa vitesse au score pour rester challengeante. Le mode deux joueurs permet un duel épique sur le même clavier.",
+    description: "Le grand classique du jeu vidéo, revisité avec une esthétique néon. En duel ou contre une IA redoutable.",
+    longDescription: "Le pionnier du jeu vidéo revient sous une identité visuelle néon futuriste. L'IA adverse adapte sa vitesse au score pour que chaque partie reste disputée. Le mode deux joueurs permet un duel épique sur le même clavier.",
     category: "action",
     tags: ["#multi", "#rétro", "#neon"],
     playUrl: "https://breizhimic.github.io/Pong/",
@@ -109,9 +109,9 @@ const GAMES_DATA = [
     difficulty: "Facile",
     playtime: "3–15 min",
     features: [
-      "Mode solo vs IA adaptive",
+      "Mode solo contre une IA adaptative",
       "Mode 2 joueurs local",
-      "Esthétique neon",
+      "Esthétique néon",
       "Score et effets sonores"
     ],
     controls: "Joueur 1 : Z/S — Joueur 2 : ↑/↓ — Espace : Servir",
@@ -123,7 +123,7 @@ const GAMES_DATA = [
     id: "jeudelavie",
     title: "Jeu de la Vie",
     emoji: "🧬",
-    description: "L'automate cellulaire de Conway. Dessine, observe, découvre des patterns infinis.",
+    description: "L'automate cellulaire de Conway. Dessinez, observez, découvrez des motifs infinis.",
     longDescription: "Une implémentation du célèbre Jeu de la Vie de John Conway. Quatre règles simples génèrent une complexité infinie — des structures stables, oscillateurs et vaisseaux émergent spontanément. Un terrain d'expérimentation fascinant pour explorer la vie artificielle.",
     category: "simulation",
     tags: ["#simulation", "#cellulaire", "#ia"],
@@ -135,9 +135,9 @@ const GAMES_DATA = [
       "Automate cellulaire de Conway",
       "Grille infinie (wrap-around)",
       "Contrôle de vitesse",
-      "Patterns pré-chargés"
+      "Motifs préchargés"
     ],
-    controls: "Clic : Activer/désactiver une cellule — Espace : Pause/Play — R : Reset",
+    controls: "Clic : Activer/désactiver une cellule — Espace : Pause/Reprise — R : Réinitialiser",
     badges: ["ai"],
     color: "#9d4edd",
     colorHex: "rgba(157,78,221,0.12)"
@@ -147,7 +147,7 @@ const GAMES_DATA = [
     title: "Centipède",
     emoji: "🐛",
     description: "Détruisez le mille-pattes qui descend en rafales. Rapide, frénétique, addictif.",
-    longDescription: "Un Centipède fidèle à l'arcade original. Le mille-pattes se fraye un chemin à travers un champ de champignons, accélérant à chaque segment touché. Vos réflexes seront mis à rude épreuve au fil des niveaux.",
+    longDescription: "Un Centipède fidèle au jeu d'arcade original. Le mille-pattes se fraye un chemin à travers un champ de champignons, accélérant à chaque segment touché. Vos réflexes seront mis à rude épreuve au fil des niveaux.",
     category: "action",
     tags: ["#arcade", "#rétro", "#shoot"],
     playUrl: "https://breizhimic.github.io/Centipede/",
@@ -158,7 +158,7 @@ const GAMES_DATA = [
       "Déplacement procédural du mille-pattes",
       "Champ de champignons dynamique",
       "Difficulté progressive par niveau",
-      "Système de score et high score"
+      "Score et meilleur score"
     ],
     controls: "Flèches ou souris : Déplacer le canon — Espace : Tirer",
     badges: ["popular"],
@@ -169,7 +169,7 @@ const GAMES_DATA = [
     id: "spaceinvaders",
     title: "Space Invaders",
     emoji: "👾",
-    description: "Défendez la Terre contre les vagues d'envahisseurs extraterrestres. Le classique SF.",
+    description: "Défendez la Terre contre les vagues d'envahisseurs extraterrestres. Le classique de la science-fiction.",
     longDescription: "Une recréation du légendaire Space Invaders avec vagues d'ennemis en formation, boucliers destructibles et OVNI surprise. Les envahisseurs accélèrent à mesure qu'ils sont éliminés — la pression monte inexorablement.",
     category: "action",
     tags: ["#arcade", "#shoot", "#rétro"],
@@ -214,7 +214,7 @@ const GAMES_DATA = [
   <rect x="58" y="8"  width="7" height="4" rx="1" fill="white" opacity=".25"/>
   <rect x="33" y="33" width="7" height="4" rx="1" fill="white" opacity=".25"/>
 </svg>`,
-    description: "Le puzzle emblématique. Empile les tétrominos, complète les lignes, survive le plus longtemps possible.",
+    description: "Le puzzle emblématique. Empilez les tétrominos, complétez les lignes, survivez le plus longtemps possible.",
     longDescription: "Une implémentation complète du Tetris classique avec les 7 tétrominos officiels, rotation SRS, système de score par lignes multiples (Single, Double, Triple, Tetris) et accélération progressive. Simple à prendre en main, impossible à maîtriser.",
     category: "logic",
     tags: ["#puzzle", "#classique", "#réflexes"],
@@ -228,7 +228,7 @@ const GAMES_DATA = [
       "Score progressif (lignes multiples)",
       "Vitesse croissante par niveau"
     ],
-    controls: "Flèches : Déplacer/Descendre — ↑ ou Z : Rotation — Espace : Drop instantané",
+    controls: "Flèches : Déplacer/Descendre — ↑ ou Z : Rotation — Espace : Chute instantanée",
     badges: ["popular"],
     icon: "🟦",
     color: "#00d4ff",

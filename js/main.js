@@ -344,7 +344,7 @@ function initContactForm() {
         resetSubmitBtn(submitBtn, btnLabel);
       }
     } catch {
-      showToast('❌ Erreur réseau — réessaie plus tard', 'info');
+      showToast('❌ Erreur réseau — réessayez plus tard', 'info');
       resetSubmitBtn(submitBtn, btnLabel);
     }
   });
